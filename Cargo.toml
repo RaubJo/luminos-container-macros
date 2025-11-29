@@ -1,0 +1,20 @@
+[package]
+name = "luminos-container-macros"
+version = "0.1.1"
+edition = "2024"
+authors = ["Joseph Raub <joseph@raubstudios.com>"]
+description = "Luminos Container Macros"
+repository = "https://github.com/RaubJo/luminos-container-macros"
+license = "MIT"
+
+[dependencies]
+syn = { version = "2", features = ["full"] }
+quote = "1"
+proc-macro2 = "1"
+luminos-contracts = { path = "../contracts", version = "0.1.1"} 
+
+[lib]
+proc-macro = true
+
+[lints]
+workspace = true
